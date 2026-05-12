@@ -1,0 +1,34 @@
+{
+  "camera": {
+    "sdk_python_path": "C:/Program Files (x86)/MVS/Development/Samples/Python/MvImport",
+    "device_index": 0,
+    "exposure_time_us": 50000.0,
+    "gain": 6.0,
+    "width": null,
+    "height": null,
+    "offset_x": null,
+    "offset_y": null,
+    "pixel_format": "BayerRG8",
+    "packet_size_auto": true,
+    "trigger_mode": "Off"
+  },
+  "capture": {
+    "output_dir": "data/images",
+    "count": 25,
+    "interval_s": 0.5,
+    "prefix": "charuco",
+    "manual_confirm": true
+  },
+  "charuco": {
+    "squares_x": 11,
+    "squares_y": 8,
+    "square_length_m": 0.020,
+    "marker_length_m": 0.015,
+    "dictionary": "DICT_4X4_50",
+    "min_corners": 12
+  },
+  "calibration": {
+    "images_dir": "data/images",
+    "output_txt": "output/camera_intrinsics.txt"
+  }
+}
